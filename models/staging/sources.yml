@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: thelook_ecommerce
+    database: bigquery-public-data
+    schema: thelook_ecommerce
+    description: "Enterprise Global E-Commerce Cloud Data Warehouse (3.33M+ total rows across clickstream, orders, inventory, and users in USD)."
+    tables:
+      - name: events
+        description: "2,431,361 web clickstream session events."
+      - name: inventory_items
+        description: "490,916 product inventory records."
+      - name: order_items
+        description: "181,856 line-item order transactions ($ USD)."
+      - name: orders
+        description: "125,165 order headers."
+      - name: products
+        description: "Global product catalog with unit costs and categories."
+      - name: users
+        description: "100,000 global customer profiles across 14+ countries."

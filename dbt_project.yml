@@ -1,0 +1,15 @@
+name: 'global_ecommerce_warehouse'
+version: '1.0.0'
+config-version: 2
+
+profile: 'bigquery_analytics'
+
+model-paths: ["models"]
+test-paths: ["tests"]
+
+models:
+  global_ecommerce_warehouse:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

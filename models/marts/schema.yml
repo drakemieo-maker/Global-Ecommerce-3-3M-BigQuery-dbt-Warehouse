@@ -1,0 +1,39 @@
+version: 2
+
+models:
+  - name: mart_category_profitability
+    description: "Gold-layer category profitability, return rate %, and gross margin ranking across 181k+ USD order items."
+    columns:
+      - name: product_category
+        tests:
+          - unique
+          - not_null
+      - name: completed_revenue_usd
+        tests:
+          - not_null
+      - name: profit_rank
+        tests:
+          - unique
+          - not_null
+
+  - name: mart_web_funnel_2_4m
+    description: "Clickstream conversion funnel (Product -> Cart -> Purchase) aggregated from 2.43M raw BigQuery events."
+    columns:
+      - name: traffic_source
+        tests:
+          - unique
+          - not_null
+      - name: total_sessions
+        tests:
+          - not_null
+
+  - name: mart_country_revenue_usd
+    description: "Global market revenue, AOV, gross margin %, and window-function revenue share across 14 countries ($ USD)."
+    columns:
+      - name: country
+        tests:
+          - unique
+          - not_null
+      - name: global_revenue_share_pct
+        tests:
+          - not_null
