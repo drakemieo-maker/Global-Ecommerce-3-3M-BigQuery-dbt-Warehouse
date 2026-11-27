@@ -1,7 +1,7 @@
 # 🌎 Global E-Commerce Cloud Data Warehouse (3.33M+ Rows | $2.71M USD)
 **Modern Data Stack:** Google BigQuery (Cloud Warehouse) | `dbt` (Medallion Architecture & Automated Quality Tests) | SQL (CTEs, Window Functions) | Python (`Pandas`, `Plotly`, `Streamlit`)
 
-### 🚀 [Click Here to Launch the Live Enterprise Executive BI Web App!](https://global-ecommerce-3-3m-bigquery-dbt-warehouse-a9gaweghcimqrtizr.streamlit.app/)])
+### 🚀 [Click Here to Launch the Live Enterprise Executive BI Web App!](https://global-ecommerce-3-3m-bigquery-dbt-warehouse-a9gaweghcimqrtizr.streamlit.app/)
 
 ---
 
